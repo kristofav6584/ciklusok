@@ -12,14 +12,14 @@ Console.WriteLine("-------------------------------------------------------------
 List<int> legtobb = new List<int>();
 int szam2;
 
-Console.WriteLine("Adj meg egy számot (0 a vége): ");
+Console.WriteLine("Adj meg egy számot: ");
 szam2 = int.Parse(Console.ReadLine());
 
 while (szam2 != 0)
 {
     legtobb.Add(szam2);
 
-    Console.WriteLine("Adj meg egy másik számot (0 a vége): ");
+    Console.WriteLine("Adj meg egy másik számot: ");
     szam2 = int.Parse(Console.ReadLine());
 }
 
@@ -70,3 +70,23 @@ for (int i = 0; i < szamok.Count; i++)
     if (szamok[i] % 2 != 0)
         Console.WriteLine(szamok[i]);
 }
+
+Console.WriteLine("---------------------------------------------------------");
+
+int db = 0;
+string szo;
+
+Console.WriteLine("Adj meg szavakat:");
+
+while (true)
+{
+    szo = Console.ReadLine();
+
+    if (szo == "vége")
+        break;
+
+    if (szo.Length > 5)
+        db++;
+}
+
+Console.WriteLine($"Összesen {db}db  öt karakternél hosszabb szót adtál meg.");
