@@ -1,4 +1,5 @@
-﻿Console.WriteLine("Adj meg egy számot: ");
+﻿/*
+Console.WriteLine("Adj meg egy számot: ");
 int szam = int.Parse(Console.ReadLine());
 Console.WriteLine("Adj meg még egy számot: ");
 int szam1 = int.Parse(Console.ReadLine());
@@ -195,3 +196,34 @@ for (int i = szoveg.Length - 1; i >= 0; i--)
 }
 
 Console.WriteLine("Visszafelé: " + visszafele);
+*/
+Console.WriteLine("----------------------------");
+List<int> szamok5 = new List<int>();
+
+int db1 = 0;
+
+for (int i = 1; i <= 10; i++)
+{
+    for (int j = 1; j <= 10; j++)
+    {
+        if (i % j == 0)
+        {
+            db1++;
+        }
+    }
+
+    if (db1 <= 2)
+    {
+        szamok5.Add(i);
+    }
+
+    db1 = 0;
+}
+
+foreach (var item in szamok5)
+{
+    Console.WriteLine(item);
+
+}
+Console.WriteLine($"{szamok5.Count} prím szám van.");
+ 
