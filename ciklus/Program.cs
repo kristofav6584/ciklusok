@@ -46,3 +46,27 @@ for (int i = 0; i < legtobb.Count; i++)
 
 Console.WriteLine($"A legtöbbször megadott szám: {legtobbSzam}");
 
+Console.WriteLine("-----------------------------------------------------------");
+
+List<int> szamok = new List<int>();
+
+for (int i = 0; i < 10; i++)
+{
+    Console.Write("Adj meg egy számot: ");
+    int szam3 = int.Parse(Console.ReadLine());
+    szamok.Add(szam3);
+}
+
+Console.WriteLine("Páros számok:");
+for (int i = 0; i < szamok.Count; i++)
+{
+    if (szamok[i] % 2 == 0)
+        Console.WriteLine(szamok[i]);
+}
+
+Console.WriteLine("Páratlan számok:");
+for (int i = 0; i < szamok.Count; i++)
+{
+    if (szamok[i] % 2 != 0)
+        Console.WriteLine(szamok[i]);
+}
