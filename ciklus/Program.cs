@@ -132,3 +132,31 @@ for (int i = 1; i <= 10; i++)
         Console.WriteLine($"{szam4} x {i} = {eredmeny}");
     }
 }
+
+Console.WriteLine("--------------------------------------------");
+
+for (int i = 1; i <= 10; i++)
+{
+    Console.Write($"Adj meg a(z) {i}. számot: ");
+    int szam5 = int.Parse(Console.ReadLine());
+
+    string pozitivNegativ;
+    if (szam5 >= 0)
+        pozitivNegativ = "pozitív";
+    else
+        pozitivNegativ = "negatív";
+
+    string parosParatlan;
+    if (szam5 % 2 == 0)
+        parosParatlan = "páros";
+    else
+        parosParatlan = "páratlan";
+
+    string oszthatoHarommal;
+    if (szam5 % 3 == 0)
+        oszthatoHarommal = "osztható 3-mal";
+    else
+        oszthatoHarommal = "nem osztható 3-mal";
+
+    Console.WriteLine($"{szam5}: {pozitivNegativ}, {parosParatlan}, {oszthatoHarommal}.");
+}
