@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ciklus")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c6b86c92e314c1bfc35c4e99247bddc965c5047")]
 [assembly: System.Reflection.AssemblyProductAttribute("ciklus")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ciklus")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

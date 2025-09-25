@@ -1,0 +1,15 @@
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\bin\Debug\net8.0\ciklus.exe
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\bin\Debug\net8.0\ciklus.deps.json
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\bin\Debug\net8.0\ciklus.runtimeconfig.json
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\bin\Debug\net8.0\ciklus.dll
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\bin\Debug\net8.0\ciklus.pdb
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ciklus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ciklus.AssemblyInfoInputs.cache
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ciklus.AssemblyInfo.cs
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ciklus.csproj.CoreCompileInputs.cache
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ciklus.dll
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\refint\ciklus.dll
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ciklus.pdb
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ciklus.genruntimeconfig.cache
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ref\ciklus.dll
+C:\Users\kovacsk1\source\repos\ciklus\ciklus\obj\Debug\net8.0\ciklus.sourcelink.json

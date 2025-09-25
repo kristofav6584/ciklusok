@@ -1,2 +1,48 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿Console.WriteLine("Adj meg egy számot: ");
+int szam = int.Parse(Console.ReadLine());
+Console.WriteLine("Adj meg még egy számot: ");
+int szam1 = int.Parse(Console.ReadLine());
+if (szam < szam1)
+    Console.WriteLine($"Az első szám {szam1}, a két szám között {szam1 - szam - 1} szám van");
+else if (szam > szam1)
+    Console.WriteLine($"Az első szám {szam}, a két szám között {szam - szam1 - 1} szám van");
+
+Console.WriteLine("--------------------------------------------------------------------------");
+
+List<int> legtobb = new List<int>();
+int szam2;
+
+Console.WriteLine("Adj meg egy számot (0 a vége): ");
+szam2 = int.Parse(Console.ReadLine());
+
+while (szam2 != 0)
+{
+    legtobb.Add(szam2);
+
+    Console.WriteLine("Adj meg egy másik számot (0 a vége): ");
+    szam2 = int.Parse(Console.ReadLine());
+}
+
+int legtobbSzam = legtobb[0];
+int legtobbDb = 1;
+
+for (int i = 0; i < legtobb.Count; i++)
+{
+    int currentSzam = legtobb[i];
+    int count = 0;
+
+    for (int j = 0; j < legtobb.Count; j++)
+    {
+        if (legtobb[j] == currentSzam)
+            count++;
+    }
+
+    if (count > legtobbDb)
+    {
+        legtobbDb = count;
+        legtobbSzam = currentSzam;
+    }
+}
+
+Console.WriteLine($"A legtöbbször megadott szám: {legtobbSzam}");
+
