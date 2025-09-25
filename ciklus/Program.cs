@@ -137,10 +137,10 @@ Console.WriteLine("--------------------------------------------");
 
 for (int i = 1; i <= 10; i++)
 {
-    Console.Write($"Adj meg a(z) {i}. számot: ");
+    Console.Write($"Adj meg az {i}. számot: ");
     int szam5 = int.Parse(Console.ReadLine());
 
-    string pozitivNegativ;
+    string pozitivNegativ;  
     if (szam5 >= 0)
         pozitivNegativ = "pozitív";
     else
@@ -160,3 +160,38 @@ for (int i = 1; i <= 10; i++)
 
     Console.WriteLine($"{szam5}: {pozitivNegativ}, {parosParatlan}, {oszthatoHarommal}.");
 }
+
+Console.WriteLine("----------------------------------------------");
+string jelszo1 = "";
+string jelszo2 = "";
+
+while (true)
+{
+    Console.Write("Add meg a jelszót: ");
+    jelszo1 = Console.ReadLine();
+
+    Console.Write("add meg megint a jelszót: ");
+    jelszo2 = Console.ReadLine();
+
+    if (jelszo1 == jelszo2)
+    {
+        Console.WriteLine("Tovább léphetsz");
+        break;
+    }
+    else
+    {
+        Console.WriteLine("Próbáld újra");
+    }
+}
+
+Console.Write("Adj meg bármilyen szöveget: ");
+string szoveg = Console.ReadLine();
+
+string visszafele = "";
+
+for (int i = szoveg.Length - 1; i >= 0; i--)
+{
+    visszafele += szoveg[i];
+}
+
+Console.WriteLine("Visszafelé: " + visszafele);
