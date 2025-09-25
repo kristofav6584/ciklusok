@@ -90,3 +90,28 @@ while (true)
 }
 
 Console.WriteLine($"Összesen {db}db  öt karakternél hosszabb szót adtál meg.");
+
+Console.WriteLine("-----------------------------------------------------");
+
+int[] szamok1 = new int[5];
+int osszeg = 0;
+int darab = 0;
+
+Console.WriteLine("Add meg a jegyeid: ");
+
+while (true)
+{
+    int jegy = int.Parse(Console.ReadLine());
+
+    if (jegy == -1)
+        break;
+
+    szamok[jegy - 1]++;
+    osszeg += jegy;
+    darab++;
+}
+
+
+double atlag = (double)osszeg / darab;
+
+Console.WriteLine($"Átlag: {atlag:F2}");
