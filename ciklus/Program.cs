@@ -115,3 +115,20 @@ while (true)
 double atlag = (double)osszeg / darab;
 
 Console.WriteLine($"Átlag: {atlag:F2}");
+
+Console.WriteLine("----------------------------------------------------");
+
+Console.Write("Adj meg egy számot egytől tízig: ");
+int szam4 = int.Parse(Console.ReadLine());
+
+
+Console.WriteLine($"itt a {szam4} szorzótáblája");
+
+for (int i = 1; i <= 10; i++)
+{
+    int eredmeny = szam4 * i;
+    if (eredmeny % 3 == 0)
+    {
+        Console.WriteLine($"{szam4} x {i} = {eredmeny}");
+    }
+}
