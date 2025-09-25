@@ -1,5 +1,4 @@
-﻿/*
-Console.WriteLine("Adj meg egy számot: ");
+﻿Console.WriteLine("Adj meg egy számot: ");
 int szam = int.Parse(Console.ReadLine());
 Console.WriteLine("Adj meg még egy számot: ");
 int szam1 = int.Parse(Console.ReadLine());
@@ -196,7 +195,7 @@ for (int i = szoveg.Length - 1; i >= 0; i--)
 }
 
 Console.WriteLine("Visszafelé: " + visszafele);
-*/
+
 Console.WriteLine("----------------------------");
 List<int> szamok5 = new List<int>();
 
@@ -226,4 +225,48 @@ foreach (var item in szamok5)
 
 }
 Console.WriteLine($"{szamok5.Count} prím szám van.");
- 
+
+Console.WriteLine("------------------------------------------");
+int döntetlen = 0;
+int nyertes = 0;
+int vesztes = 0;
+Random random = new Random();
+int tovabb = 0;
+String player;
+String computer;
+while (tovabb <= 5)
+{
+    Console.Write("Kérem a választását (kő, papír, olló): ");
+    player = Console.ReadLine().ToLower();
+    int computerChoice = random.Next(1, 4);
+    if (computerChoice == 1)
+    {
+        computer = "kő";
+    }
+    else if (computerChoice == 2)
+    {
+        computer = "papír";
+    }
+    else
+    {
+        computer = "olló";
+    }
+    Console.WriteLine($"A gép választása: {computer}");
+    if (player == computer)
+    {
+        Console.WriteLine("Döntetlen!");
+        döntetlen++;
+    }
+    else if ((player == "kő" && computer == "olló") || (player == "papír" && computer == "kő") || (player == "olló" && computer == "papír"))
+    {
+        Console.WriteLine("Nyertél!");
+        nyertes++;
+    }
+    else
+    {
+        Console.WriteLine("Vesztettél!");
+        vesztes++;
+    }
+    tovabb++;
+}
+Console.WriteLine($"Eredmény: {nyertes} nyertes, {vesztes} vesztes, {döntetlen} döntetlen kört játszottál.");
